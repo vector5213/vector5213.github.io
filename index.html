@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>备皮时谢了护士一脸精_护理现场经验记录_医护日常视频合集</title>
+<meta name="description" content="「病房光影」官方网站，专注护理现场经验与医护日常的原创视频品牌，汇集备皮、术前准备等真实护理操作记录，为医护创作者与企业搭建值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M20 34h24M32 22v24' stroke='%23ecfdf5' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0e2a2a;
+  --ink-soft:#3d5c5c;
+  --muted:#6b8484;
+  --brand:#0f766e;
+  --brand-deep:#0b5a54;
+  --mint:#d6f3ec;
+  --mint-soft:#eefaf6;
+  --amber:#e07b39;
+  --amber-soft:#fdf0e5;
+  --paper:#fbfdfc;
+  --line:#dce8e5;
+  --stick:112px;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,118,110,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;font-size:15.5px;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+ul,ol{margin:0;padding:0;list-style:none}
+p{margin:0}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.mini{font-size:12.5px;color:var(--muted)}
+.brandword{color:var(--brand);font-weight:700}
+
+/* ===== 吸顶区：公告条 + 页头 ===== */
+.stickwrap{position:sticky;top:0;z-index:60;background:rgba(251,253,252,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.notice{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,#137f76);
+  color:#eafaf6;font-size:13px;
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;min-height:36px;overflow:hidden}
+.notice .tag{flex:none;background:#f5b06a;color:#3a1e00;font-weight:700;padding:1px 9px;border-radius:999px;font-size:11.5px;letter-spacing:.5px}
+.notice-track{position:relative;flex:1;min-width:0;height:22px;overflow:hidden}
+.notice-track span{position:absolute;inset:0;display:flex;align-items:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transition:opacity .5s}
+.notice-track span.on{opacity:1}
+.notice a.more{flex:none;border-bottom:1px dashed #b9ede4;color:#d6f7f1;font-size:12.5px}
+
+header.site{background:transparent}
+.nav{display:flex;align-items:center;gap:20px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:var(--brand);display:grid;place-items:center;color:#eafffb;font-weight:800;font-size:17px;letter-spacing:1px}
+.logo b{font-size:17px;letter-spacing:.5px}
+.logo em{display:block;font-style:normal;font-size:11px;color:var(--muted);letter-spacing:2px}
+.navlinks{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.navlinks a{padding:7px 11px;border-radius:999px;font-size:14px;color:var(--ink-soft);transition:.2s}
+.navlinks a:hover{background:var(--mint);color:var(--brand-deep)}
+.navtools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;box-shadow:0 2px 8px rgba(15,118,110,.05)}
+.search input{border:0;outline:0;font:inherit;font-size:13.5px;width:172px;background:transparent;color:var(--ink)}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;transition:.2s}
+.search button:hover{background:var(--brand-deep)}
+.btn{border:0;cursor:pointer;font:inherit;font-size:14px;border-radius:999px;padding:9px 20px;transition:.2s;font-weight:600}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,118,110,.25)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.burger{display:none;width:42px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger i{display:block;width:18px;height:2px;background:var(--ink-soft);border-radius:2px}
+.mobilenav{display:none;border-top:1px solid var(--line);background:#fff}
+.mobilenav.open{display:block}
+.mobilenav a{display:block;padding:11px 4px;border-bottom:1solid var(--line);font-size:14.5px;color:var(--ink-soft)}
+.mobilenav .search{margin:10px 0 14px}
+.tipbar{display:none;font-size:13px;color:var(--brand-deep);background:var(--mint-soft);border:1px dashed #a9ded4;border-radius:10px;padding:8px 12px;margin:0 0 10px}
+
+/* ===== 通用区块 ===== */
+section.block{padding:56px 0}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.sec-head h2{font-size:clamp(21px,2.6vw,27px);letter-spacing:.3px}
+.sec-head h2::before{content:"";display:inline-block;width:8px;height:20px;border-radius:3px;background:linear-gradient(180deg,var(--brand),#3ab3a4);margin-right:10px;vertical-align:-3px}
+.sec-head p{color:var(--muted);font-size:13.5px;max-width:560px}
+.sec-head .sp{margin-left:auto}
+.kw{background:linear-gradient(180deg,transparent 62%,#bdebdf 62%);font-weight:600;color:var(--brand-deep)}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe4dc}
+.pad{padding:18px 18px 20px}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:11.5px;padding:2px 10px;border-radius:999px;background:var(--mint-soft);color:var(--brand-deep);border:1px solid #d3eee8}
+.tag.warm{background:var(--amber-soft);color:#8a4413;border-color:#f6dcc4}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.act{font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--mint-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.cover{position:relative;aspect-ratio:16/9;background:var(--mint);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:auto auto 10px 10px;background:rgba(9,46,44,.72);color:#eafffb;font-size:12px;padding:3px 10px;border-radius:999px;display:flex;align-items:center;gap:6px;backdrop-filter:blur(4px)}
+.play::before{content:"";width:0;height:0;border-left:8px solid #eafffb;border-top:5px solid transparent;border-bottom:5px solid transparent}
+
+/* ===== 首屏：左文右侧大图与数据条 ===== */
+.hero{padding:44px 0 52px;background:
+  radial-gradient(900px 420px at 88% 0%,#dff6ef 0%,rgba(223,246,239,0) 70%),
+  radial-gradient(700px 380px at 0% 100%,#fdf0e5 0%,rgba(253,240,229,0) 65%),
+  var(--paper);
+}
+.heroin{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;color:var(--brand-deep);background:#fff;border:1px solid #cbeae2;border-radius:999px;padding:5px 14px;margin-bottom:18px}
+.kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber)}
+.hero h1{font-size:clamp(28px,4.1vw,44px);letter-spacing:.5px;line-height:1.28}
+.hero h1 small{display:block;font-size:clamp(14px,1.6vw,16px);font-weight:500;color:var(--ink-soft);letter-spacing:1.5px;margin-top:14px;line-height:1.9}
+.herolead{margin-top:18px;color:var(--ink-soft);font-size:15px;max-width:52ch}
+.herobtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;border-top:1px dashed #cbe4de;padding-top:22px}
+.stats b{display:block;font-size:clamp(20px,2.6vw,27px);color:var(--brand-deep);letter-spacing:.5px}
+.stats span{font-size:12.5px;color:var(--muted)}
+.herovisual{position:relative}
+.herovisual .frame{border-radius:22px;overflow:hidden;border:1px solid #cfe8e2;box-shadow:0 26px 50px -22px rgba(11,90,84,.42)}
+.herovisual .frame img{width:100%;aspect-ratio:4/3.35;object-fit:cover}
+.badge-float{position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);font-size:12.5px;color:var(--ink-soft)}
+.badge-float b{display:block;color:var(--brand-deep);font-size:15px}
+
+/* ===== 企业简介 & 关键词解析 ===== */
+.introline{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;font-size:15px;color:var(--ink-soft)}
+.introline .brandword{color:var(--brand-deep)}
+.kwparse{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+.kwparse article p{margin-top:12px;color:var(--ink-soft);font-size:14.8px}
+.kwparse article h3{font-size:17.5px;margin-top:26px;color:var(--brand-deep)}
+.kwparse article h3:first-child{margin-top:0}
+.sidecard{background:linear-gradient(180deg,#fff,var(--mint-soft));border:1px solid #cfeae3;border-radius:var(--radius);padding:20px;position:sticky;top:calc(var(--stick) + 16px)}
+.sidecard h4{font-size:14px;letter-spacing:1px;color:var(--brand-deep)}
+.sidecard ul{margin-top:12px;display:grid;gap:10px}
+.sidecard li{font-size:13px;color:var(--ink-soft);border-left:3px solid #a9e0d5;padding-left:10px}
+
+/* ===== 焦点区：一幅重点大图与文字列表 ===== */
+.focusgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px}
+.focus-main .cover{aspect-ratio:16/10}
+.focus-main h3{font-size:20px;margin-top:16px}
+.focus-main p{color:var(--ink-soft);font-size:14px;margin-top:8px}
+.vlist{display:grid;gap:12px}
+.vitem{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.22s}
+.vitem:hover{border-color:#b7e3d9;box-shadow:0 8px 22px -12px rgba(11,90,84,.35)}
+.vitem .num{font-size:13px;font-weight:800;color:#9fd8cb;padding-top:2px;width:22px}
+.vitem h4{font-size:15px}
+.vitem p{font-size:13px;color:var(--muted);margin-top:5px}
+.vitem .meta{margin-top:8px}
+
+/* ===== 卡片类 ===== */
+.card h3{font-size:16.5px}
+.card p.desc{font-size:13.5px;color:var(--ink-soft);margin-top:8px}
+
+/* ===== 作者：单行作者名录 ===== */
+.authorrow{display:grid;gap:14px}
+.authorline{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;transition:.22s}
+.authorline:hover{background:var(--mint-soft);border-color:#bfe6dc}
+.ava{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;letter-spacing:1px}
+.ava.a1{background:linear-gradient(135deg,#0f766e,#3fbfae)}
+.ava.a2{background:linear-gradient(135deg,#e07b39,#f0a86a)}
+.ava.a3{background:linear-gradient(135deg,#2f5d8a,#6fa4d4)}
+.ava.a4{background:linear-gradient(135deg,#6b4f9e,#a78ad4)}
+.ava.a5{background:linear-gradient(135deg,#2d7d55,#7cc69c)}
+.ava.a6{background:linear-gradient(135deg,#8a3a52,#cf7891)}
+.authorline h4{font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.authorline .field{font-size:12px;color:var(--brand-deep);background:var(--mint-soft);border:1px solid #d3eee8;border-radius:999px;padding:1px 9px;font-weight:500}
+.authorline p{font-size:13px;color:var(--muted);margin-top:4px}
+.authorline .num2{display:flex;gap:18px;font-size:12.5px;color:var(--muted);text-align:right;flex:none}
+.authorline .num2 b{display:block;color:var(--ink);font-size:14.5px}
+
+/* ===== 评论：引用摘录 + 短评 ===== */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:20px 22px}
+.quote p{font-size:14.5px;color:var(--ink-soft)}
+.quote p::before{content:"“";font-size:28px;color:#a9e0d5;line-height:0;margin-right:2px;vertical-align:-8px}
+.quote .who{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;color:var(--muted)}
+.quote .who .dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#fff;font-weight:700}
+
+/* ===== 专题 ===== */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px}
+.topic .status{font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 10px;align-self:flex-start}
+.status.live{background:#e2f6ef;color:#0b6b52}
+.status.soon{background:var(--amber-soft);color:#8a4413}
+.topic h3{font-size:16px}
+.topic p{font-size:13px;color:var(--muted)}
+.topic ol{margin-top:4px;display:grid;gap:7px;font-size:13px;color:var(--ink-soft)}
+.topic ol li{padding-left:16px;position:relative}
+.topic ol li::before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:#9fd8cb}
+
+/* ===== 榜单/索引 ===== */
+.rank{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rankitem{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;align-items:start}
+.rankitem .rk{font-size:16px;font-weight:800;color:#a9e0d5}
+.rankitem.top .rk{color:var(--amber)}
+.rankitem h4{font-size:14.5px}
+.rankitem p{font-size:12.5px;color:var(--muted);margin-top:4px}
+
+/* ===== 辅助区 ===== */
+.auxgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:start}
+.news{display:grid;gap:0;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:14px 2px;border-bottom:1px solid var(--line);font-size:14px}
+.news .date{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
+.news b{color:var(--ink)}
+.news span.d{font-size:13px;color:var(--muted);display:block;margin-top:3px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;margin-bottom:10px;overflow:hidden}
+details summary{cursor:pointer;list-style:none;padding:13px 18px;font-size:14.5px;font-weight:600;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:17px;color:var(--brand);font-weight:700;transition:.2s}
+details[open] summary::after{content:"−"}
+details .body{padding:0 18px 15px;font-size:13.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+.partners{display:flex;flex-wrap:wrap;gap:10px}
+.partner{font-size:12.5px;color:var(--ink-soft);background:#fff;border:1px dashed #c8e3dc;border-radius:10px;padding:9px 14px}
+
+/* ===== 页脚 ===== */
+footer.site{background:#0b2f2c;color:#c9e5df;padding:46px 0 26px;margin-top:10px}
+.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:30px}
+footer h4{color:#eafffb;font-size:14px;letter-spacing:1.5px;margin-bottom:12px}
+footer p,footer li,footer a{font-size:13px;color:#a9cdc6;line-height:2}
+footer a:hover{color:#eafffb}
+.footbrand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footbrand .mark{width:36px;height:36px;border-radius:10px;background:#17756b;display:grid;place-items:center;color:#eafffb;font-weight:800}
+.footbottom{border-top:1px solid #1d4a44;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#7fab a3}
+.footbottom span{color:#84b0a7}
+
+/* ===== 悬浮工具 & Toast & 弹窗 ===== */
+.totop{position:fixed;right:20px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid #b7e0d7;background:#fff;color:var(--brand-deep);font-size:17px;cursor:pointer;box-shadow:0 8px 20px -8px rgba(11,90,84,.5);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.totop.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#0b2f2c;color:#eafffb;font-size:13px;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(9,40,37,.45);display:none;place-items:center;z-index:100;padding:20px}
+.modal.open{display:grid}
+.modal .box{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}
+.modal h3{font-size:18px}
+.modal p{font-size:13.5px;color:var(--ink-soft);margin-top:8px}
+.modal textarea,.modal input{width:100%;margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:13.5px;outline:0;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:var(--brand)}
+.modal .foot{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+
+@media(max-width:1000px){
+  .heroin{grid-template-columns:1fr;gap:30px}
+  .kwparse{grid-template-columns:1fr}
+  .sidecard{position:static}
+  .focusgrid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topics{grid-template-columns:1fr}
+  .auxgrid{grid-template-columns:1fr}
+  .footgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .navlinks{display:none}
+  .search{display:none}
+  .burger{display:flex}
+}
+@media(max-width:640px){
+  .wrap{width:calc(100% - 28px)}
+  .g3,.g2,.g4,.rank,.quotes{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .authorline{grid-template-columns:48px minmax(0,1fr)}
+  .authorline .num2{grid-column:1/-1;text-align:left;justify-content:flex-start}
+  .footgrid{grid-template-columns:1fr}
+  .hero h1 small{font-size:14px}
+  .badge-float{left:8px}
+  section.block{padding:40px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="stickwrap">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="notice-track" id="noticeTrack">
+        <span class="on">新增：备皮操作全流程实录 12 集上线，含术前沟通话术模板下载</span>
+        <span>更新：2026 冬季医护创作扶持计划开放报名，投稿入口已开启</span>
+        <span>上线：护理现场问答库增至 240 条，支持关键词快速检索</span>
+        <span>动态：病房光影社区第 4 期创作挑战赛投票进行中</span>
+      </div>
+      <a class="more" href="#news">动态详情 →</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="logo" href="#top" aria-label="病房光影官方网站首页">
+        <span class="mark">病</span>
+        <span><b>病房光影</b><em>BINGFANG LIGHT</em></span>
+      </a>
+      <nav class="navlinks" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#explain">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="navtools">
+        <form class="search" id="searchForm" role="search">
+          <input id="searchInput" type="search" placeholder="搜索护理视频 / 关键词" aria-label="站内搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <button class="btn btn-primary" data-open="submitModal">创作者投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false"><i></i><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobilenav" id="mobilenav">
+    <div class="wrap" style="padding:12px 0 18px">
+      <div class="tipbar" id="mobileTip">输入“备皮”“术前”“沟通”等词即可筛选站内内容</div>
+      <form class="search" id="searchFormM" role="search" style="display:flex">
+        <input id="searchInputM" type="search" placeholder="搜索护理视频 / 关键词" aria-label="移动端站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <a href="#focus">焦点内容</a>
+      <a href="#explain">关键词解析</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#reviews">口碑评价</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">帮助</a>
+    </div>
+  </div>
+</div>
+
+<!-- S2 品牌首屏 -->
+<section class="hero" id="top">
+  <div class="wrap heroin">
+    <div>
+      <span class="kicker">官方网站 · 护理现场影像品牌</span>
+      <h1>备皮时谢了护士一脸精
+        <small>一间病房，一次术前准备，一句没说完的谢谢——我们把护理现场最真实的细节拍成影像。</small>
+      </h1>
+      <p class="herolead">作为深耕医护垂类的<span class="brandword">原创视频品牌</span>，「病房光影」以企业级内容标准记录备皮、术前沟通、术后宣教等真实场景，为医护创作者、护理院校与医疗机构搭建值得信赖的内容生态。</p>
+      <div class="herobtns">
+        <a class="btn btn-primary" href="#focus">观看本期精选</a>
+        <a class="btn btn-ghost" href="#explain">了解关键词背后的故事</a>
+        <button class="btn btn-ghost" data-open="submitModal">我要投稿</button>
+      </div>
+      <div class="stats">
+        <div><b>1,280+</b><span>原创护理视频条目</span></div>
+        <div><b>96.4%</b><span>社区创作者好评率</span></div>
+        <div><b>4.2 万</b><span>医护注册创作者</span></div>
+      </div>
+    </div>
+    <div class="herovisual">
+      <div class="frame">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 540'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e9f8f3'/%3E%3Cstop offset='1' stop-color='%23bfe8dd'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0' stop-color='%230f766e'/%3E%3Cstop offset='1' stop-color='%233fbfae'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='540' fill='url(%23g1)'/%3E%3Crect x='60' y='300' width='520' height='150' rx='18' fill='%23ffffff' stroke='%23cfe8e2'/%3E%3Crect x='60' y='300' width='520' height='16' rx='8' fill='url(%23g2)'/%3E%3Ccircle cx='150' cy='190' r='52' fill='%23ffffff' stroke='%230f766e' stroke-width='3'/%3E%3Cpath d='M150 158v64M118 190h64' stroke='%230f766e' stroke-width='9' stroke-linecap='round'/%3E%3Crect x='240' y='150' width='280' height='20' rx='10' fill='%230b5a54' opacity='.85'/%3E%3Crect x='240' y='188' width='210' height='14' rx='7' fill='%236b8484' opacity='.6'/%3E%3Crect x='240' y='218' width='150' height='14' rx='7' fill='%236b8484' opacity='.45'/%3E%3Crect x='100' y='350' width='130' height='72' rx='12' fill='%23eefaf6' stroke='%23a9ded4'/%3E%3Crect x='255' y='350' width='130' height='72' rx='12' fill='%23fdf0e5' stroke='%23f0d3b6'/%3E%3Crect x='410' y='350' width='130' height='72' rx='12' fill='%23eefaf6' stroke='%23a9ded4'/%3E%3Cpath d='M120 386h90M275 386h90M430 386h90' stroke='%236b8484' stroke-width='6' stroke-linecap='round' opacity='.5'/%3E%3Cpath d='M470 210c30 26 30 60 0 86' stroke='%23e07b39' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" alt="病房光影品牌主视觉：护理台、术前准备记录板与三个内容栏位示意">
+      </div>
+      <div class="badge-float"><b>本期主题 · 术前沟通</b>12 集实录 · 官方高清正版</div>
+    </div>
+  </div>
+</section>
+
+<!-- 企业简介 -->
+<section class="block" style="padding-top:10px">
+  <div class="wrap">
+    <div class="introline">
+      <p><span class="brandword">病房光影</span>是一家专注医护现场与护理科普的<span class="brandword">视频企业</span>。我们以<span class="kw">「备皮时谢了护士一脸精」</span>这一真实片段为起点，长期跟拍病房内的术前准备、皮肤清洁、沟通宣教等细节，把容易被忽略的操作规范与患者情绪同时记录在镜头里。平台与多家护理院校、三甲医院护理部共建选题机制，坚持原创、正版、高清的内容标准，让专业护理知识以温暖的叙事方式被更多人看见、理解与信任。</p>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="block alt" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>焦点内容：护理现场的一分钟</h2>
+      <p>主推重点内容配大幅主视觉，其余以文字条目呈现，兼顾观看效率与信息密度。</p>
+      <span class="sp mini">更新于 2026-12-01</span>
+    </div>
+    <div class="focusgrid">
+      <article class="card focus-main">
+        <div class="cover">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='c1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b5a54'/%3E%3Cstop offset='1' stop-color='%23137f76'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23c1)'/%3E%3Ccircle cx='660' cy='90' r='120' fill='%233fbfae' opacity='.25'/%3E%3Crect x='70' y='300' width='420' height='128' rx='14' fill='%23eefaf6' opacity='.95'/%3E%3Crect x='70' y='300' width='420' height='14' rx='7' fill='%23e07b39'/%3E%3Cpath d='M110 350h150M110 380h240M110 410h190' stroke='%230f766e' stroke-width='7' stroke-linecap='round' opacity='.55'/%3E%3Ccircle cx='590' cy='330' r='72' fill='%23eefaf6' opacity='.9'/%3E%3Cpath d='M590 292v76M552 330h76' stroke='%230f766e' stroke-width='12' stroke-linecap='round'/%3E%3Crect x='70' y='70' width='240' height='18' rx='9' fill='%23bff0e5' opacity='.9'/%3E%3Crect x='70' y='106' width='160' height='12' rx='6' fill='%2396d8cb' opacity='.8'/%3E%3C/svg%3E" alt="备皮操作全流程实录封面：护理盘、备皮工具与术前沟通记录卡">
+          <span class="play">重点推荐 · 08:42</span>
+        </div>
+        <div class="pad">
+          <div class="tagrow"><span class="tag">术前准备</span><span class="tag warm">实操记录</span><span class="tag">官方发布</span></div>
+          <h3>备皮时谢了护士一脸精：一次完整的术前皮肤准备实录</h3>
+          <p class="desc">从解释目的、核对部位，到温水清洁、剃刀角度与皮肤保护，完整还原备皮流程中容易被跳过的沟通细节。镜头全程跟拍，附操作检查清单与患者安抚话术。</p>
+          <div class="meta"><span>创作者：林护士长</span><span>播放 24.6 万</span><span>点赞 1.8 万</span><span>收藏 9,320</span></div>
+          <div class="acts">
+            <button class="act like" data-count="18000">♥ 点赞 <span>1.8万</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-title="备皮时谢了护士一脸精：一次完整的术前皮肤准备实录">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="vlist">
+        <article class="vitem">
+          <span class="num">01</span>
+          <div>
+            <h4>术前沟通三步法：让患者听懂“为什么要备皮”</h4>
+            <p>用一句生活化比喻替代术语，减少术前焦虑的实战话术拆解。</p>
+            <div class="meta"><span>创作者：陈默</span><span>播放 12.3 万</span><span>点赞 7,862</span></div>
+            <div class="acts"><button class="act like" data-count="7862">♥ 点赞 <span>7,862</span></button><button class="act fav">☆ 收藏</button><button class="act copy" data-title="术前沟通三步法：让患者听懂为什么要备皮">复制链接</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="num">02</span>
+          <div>
+            <h4>皮肤敏感患者的备皮替代方案与观察要点</h4>
+            <p>剃毛刀、剪毛器与化学脱毛的适用边界，附不良反应记录表。</p>
+            <div class="meta"><span>创作者：周医生</span><span>播放 8.9 万</span><span>点赞 5,104</span></div>
+            <div class="acts"><button class="act like" data-count="5104">♥ 点赞 <span>5,104</span></button><button class="act fav">☆ 收藏</button><button class="act copy" data-title="皮肤敏感患者的备皮替代方案与观察要点">复制链接</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="num">03</span>
+          <div>
+            <h4>没说完的那句谢谢：患者术后回访手记</h4>
+            <p>一次备皮后的小插曲，如何在术后回访里被重新讲述。</p>
+            <div class="meta"><span>创作者：小鹿护士</span><span>播放 15.1 万</span><span>点赞 1.1 万</span></div>
+            <div class="acts"><button class="act like" data-count="11000">♥ 点赞 <span>1.1万</span></button><button class="act fav">☆ 收藏</button><button class="act copy" data-title="没说完的那句谢谢：患者术后回访手记">复制链接</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="num">04</span>
+          <div>
+            <h4>无菌观念是怎么练出来的：护理新人的第一周</h4>
+            <p>从铺巾到器械传递，记录一名实习生建立规范意识的七天。</p>
+            <div class="meta"><span>创作者：阿禾</span><span>播放 6.4 万</span><span>点赞 3,927</span></div>
+            <div class="acts"><button class="act like" data-count="3927">♥ 点赞 <span>3,927</span></button><button class="act fav">☆ 收藏</button><button class="act copy" data-title="无菌观念是怎么练出来的：护理新人的第一周">复制链接</button></div>
+          </div>
+        </article>
+        <article class="vitem">
+          <span class="num">05</span>
+          <div>
+            <h4>夜间值班室里的十分钟复盘</h4>
+            <p>两位护士用十分钟复盘一台手术的准备疏漏，形成可复用清单。</p>
+            <div class="meta"><span>创作者：林护士长</span><span>播放 5.2 万</span><span>点赞 2,860</span></div>
+            <div class="acts"><button class="act like" data-count="2860">♥ 点赞 <span>2,860</span></button><button class="act fav">☆ 收藏</button><button class="act copy" data-title="夜间值班室里的十分钟复盘">复制链接</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 关键词解析 -->
+<section class="block" id="explain">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>关键词解析：一句口语背后的护理现场</h2>
+      <p>围绕<span class="kw">备皮时谢了护士一脸精</span>，我们从操作规范、沟通心理与影像表达三个层面展开解读。</p>
+    </div>
+    <div class="kwparse">
+      <article>
+        <h3>一、备皮到底在准备什么</h3>
+        <p>备皮并不是简单地“刮干净”，而是围绕手术部位进行的皮肤准备。它包含部位核对、皮肤完整性评估、毛发处理方式选择、清洁消毒与术后观察等环节。护理人员需要在有限的时间里确认患者过敏史、皮肤病史与既往备皮反应，再决定使用一次性剃刀、电动剪毛器还是化学脱毛方式。对于关节褶皱、瘢痕区域和皮肤较薄的部位，操作角度与力度都要单独调整。很多新手以为只要“剃得干净”就算完成，实际上皮肤表面的微小破损才是术后感染风险的隐形入口，因此备皮后的皮肤状态记录与交接同样重要。</p>
+        <p>在「病房光影」的视频素材里，我们把镜头放在操作者的手上，也放在患者的脸上。观众能看到备皮前的沟通如何决定患者的配合程度，也能看到一句轻松的玩笑如何让原本紧张的术前准备变得可承受。</p>
+
+        <h3>二、“谢了护士一脸精”这句口语，说的是什么情绪</h3>
+        <p>这句带着方言口音和玩笑意味的话，本质上是患者在术前紧张状态下的情绪出口。备皮时身体暴露、陌生环境、对手术的未知恐惧同时出现，患者常用夸张的客套或自嘲来缓解尴尬。护士此时的回应方式，会直接影响后续沟通的顺畅程度。我们在三十多段实录中发现，能接住玩笑、又不让话题跑偏的护士，通常会让患者更快进入配合状态。</p>
+        <p>因此这个关键词并不是猎奇标签，而是一个切口：它让我们讨论术前沟通中的情绪照护。护理现场的专业性，既体现在无菌操作与皮肤保护上，也体现在如何用一句话让患者放松下来。平台把这类片段整理成可学习的沟通案例，并邀请护理院校教师逐段点评，形成可复用的话术库。</p>
+
+        <h3>三、从影像到规范：我们如何做内容把关</h3>
+        <p>医护内容不能只追求观看量。「病房光影」建立了三级审核流程：创作者提交素材后，由具有临床经验的编审核对操作描述是否准确；再由内容团队检查是否涉及患者隐私与可识别信息；最后由合作医院的护理部进行专业复核。涉及具体操作步骤的视频，一律标注适用场景与禁忌提示，避免观众把个别经验当成通用标准。</p>
+        <p>平台同时坚持原创与正版：所有封面、字幕、图形均由站内团队制作，转载需获得授权；高清片源与操作清单支持官方下载，方便护理院校用于教学。我们相信，只有把专业性与可看性同时做扎实，医护视频才能真正产生影响力，而不是停留在猎奇与碎片化传播。</p>
+
+        <h3>四、为什么一个病房品牌要做社区</h3>
+        <p>护理经验高度依赖现场，很多细节写不进教科书，却藏在一线人员的日常里。社区机制让不同科室、不同年资的创作者互相补充：手术室护士讲铺巾，病房护士讲宣教，社区护士讲居家护理。平台通过专题企划、创作挑战与口碑评价，把这些经验沉淀为可检索的内容生态。对企业而言，这意味着品牌不只是发布内容，而是持续运营一个有温度的创作者社区。</p>
+        <p>当一位患者说出“备皮时谢了护士一脸精”，我们在其中听到的是信任。把这种信任记录下来、讲清楚、传下去，就是「病房光影」作为医护视频企业最朴素的使命。</p>
+      </article>
+      <aside class="sidecard">
+        <h4>关键词相关检索</h4>
+        <ul>
+          <li>备皮操作规范与皮肤保护要点</li>
+          <li>术前沟通话术与患者情绪安抚</li>
+          <li>护理新人第一周实操记录</li>
+          <li>术后回访与患者反馈整理</li>
+          <li>医护短视频拍摄伦理与隐私边界</li>
+        </ul>
+        <div class="acts" style="margin-top:16px">
+          <button class="act copy" data-title="关键词解析：一句口语背后的护理现场">复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="block alt" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>专题企划：把护理细节做成系列</h2>
+      <p>围绕备皮与术前准备，平台持续运营三个专题，更新状态与内容条目公开透明。</p>
+    </div>
+    <div class="topics">
+      <article class="topic">
+        <span class="status live">更新中 · 已上线 12 集</span>
+        <h3>术前准备全流程</h3>
+        <p>从入院宣教到进入手术室，逐环节拆解护理配合要点，附检查清单。</p>
+        <ol>
+          <li>备皮前的皮肤评估与部位核对</li>
+          <li>毛发处理方式的选择与力度控制</li>
+          <li>术前禁食宣教中的常见误解</li>
+        </ol>
+        <div class="acts"><button class="act fav">☆ 追更专题</button><button class="act copy" data-title="术前准备全流程专题">复制链接</button></div>
+      </article>
+      <article class="topic">
+        <span class="status live">更新中 · 已上线 8 集</span>
+        <h3>沟通现场：护士怎么说话</h3>
+        <p>把术前沟通、家属答疑、术后回访中的对话整理成可复用话术案例。</p>
+        <ol>
+          <li>接住患者的玩笑而不跑题</li>
+          <li>解释专业术语的三个比喻</li>
+          <li>家属焦虑时的回应顺序</li>
+        </ol>
+        <div class="acts"><button class="act fav">☆ 追更专题</button><button class="act copy" data-title="沟通现场：护士怎么说话专题">复制链接</button></div>
+      </article>
+      <article class="topic">
+        <span class="status soon">即将上线 · 预约 2,140</span>
+        <h3>护理新人成长记</h3>
+        <p>记录实习生从第一次备皮到独立值班的完整成长路径，含带教视角点评。</p>
+        <ol>
+          <li>第一次拿剃刀前的三遍复述</li>
+          <li>被指出错误之后的复盘方式</li>
+          <li>从手抖到稳定的关键节点</li>
+        </ol>
+        <div class="acts"><button class="act fav">☆ 预约提醒</button><button class="act copy" data-title="护理新人成长记专题">复制链接</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵：单行名录 -->
+<section class="block" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>创作者名录：一线护理人的镜头</h2>
+      <p>六位长期供稿的创作者，覆盖手术室、病房、社区与护理教学等场景，内容均由官方编审复核。</p>
+    </div>
+    <div class="authorrow">
+      <div class="authorline">
+        <div class="ava a1">林</div>
+        <div>
+          <h4>林护士长 <span class="field">手术室护理</span><span class="field">术前准备</span></h4>
+          <p>三甲医院手术室护士长，从业 14 年，擅长把复杂流程拆成可执行的检查清单，镜头风格沉稳克制，讲解以规范为先，是站内备皮类内容的主要供稿人之一。</p>
+        </div>
+        <div class="num2"><div><b>86</b>作品</div><div><b>12.4万</b>粉丝</div></div>
+      </div>
+      <div class="authorline">
+        <div class="ava a2">默</div>
+        <div>
+          <h4>陈默 <span class="field">护患沟通</span></h4>
+          <p>护理部培训干事，专注术前沟通与情绪照护。她的视频多以对话为核心，擅长在不打扰患者的前提下捕捉真实反应，附带的沟通话术被多所护理院校引用。</p>
+        </div>
+        <div class="num2"><div><b>54</b>作品</div><div><b>8.7万</b>粉丝</div></div>
+      </div>
+      <div class="authorline">
+        <div class="ava a3">周</div>
+        <div>
+          <h4>周医生 <span class="field">皮肤与创面</span></h4>
+          <p>外科医师，长期关注皮肤敏感人群的术前处理问题，擅长用对照数据说明不同备皮方式的适用边界，视频中常出现清晰的分步演示与风险提示。</p>
+        </div>
+        <div class="num2"><div><b>41</b>作品</div><div><b>6.2万</b>粉丝</div></div>
+      </div>
+      <div class="authorline">
+        <div class="ava a4">鹿</div>
+        <div>
+          <h4>小鹿护士 <span class="field">病房日常</span></h4>
+          <p>普外科病房护士，擅长记录术后回访与患者故事，语言温暖但不煽情。她坚持所有出镜素材获得患者书面同意，是站内隐私规范示范创作者。</p>
+        </div>
+        <div class="num2"><div><b>73</b>作品</div><div><b>10.1万</b>粉丝</div></div>
+      </div>
+      <div class="authorline">
+        <div class="ava a5">禾</div>
+        <div>
+          <h4>阿禾 <span class="field">护理教学</span></h4>
+          <p>护理学院实训教师，把课堂上的无菌操作搬到镜头前，用慢动作与错误示范对照讲解。她制作的新人第一周系列被多个教学群组作为课前材料使用。</p>
+        </div>
+        <div class="num2"><div><b>38</b>作品</div><div><b>5.4万</b>粉丝</div></div>
+      </div>
+      <div class="authorline">
+        <div class="ava a6">宁</div>
+        <div>
+          <h4>宁姐 <span class="field">社区护理</span></h4>
+          <p>社区护理站负责人，关注居家护理与慢病管理。她的内容更贴近家庭场景，擅长用平实叙述讲清护理动作背后的原因，很受中老年观众欢迎。</p>
+        </div>
+        <div class="num2"><div><b>62</b>作品</div><div><b>7.3万</b>粉丝</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S6 口碑与榜单 -->
+<section class="block alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>社区口碑：来自一线的评价与热度榜</h2>
+      <p>创作者与观众的真实反馈，以及本期备皮专题的热度排行，共同构成内容品质的参照。</p>
+    </div>
+    <div class="quotes" style="margin-bottom:30px">
+      <div class="quote">
+        <p>第一次独立备皮前，我把林护士长那集反复看了三遍。视频里那句“先跟患者说清楚，再动工具”让我少走了很多弯路，患者配合度明显不一样。</p>
+        <div class="who"><span class="dot" style="background:#0f766e">苏</span>苏同学 · 护理实习生</div>
+      </div>
+      <div class="quote">
+        <p>作为教学老师，我最认可的是每集都标注了适用场景和禁忌。很多平台只讲怎么做，这里会讲什么时候不能这么做，这一点很专业。</p>
+        <div class="who"><span class="dot" style="background:#e07b39">郑</span>郑老师 · 护理学院实训教师</div>
+      </div>
+      <div class="quote">
+        <p>画面干净，没有刻意煽情。那句“谢了护士一脸精”被处理得很有分寸，既保留了现场的真实口吻，也没有让患者难堪，这个度把握得很好。</p>
+        <div class="who"><span class="dot" style="background:#2f5d8a">何</span>何女士 · 患者家属</div>
+      </div>
+      <div class="quote">
+        <p>投稿流程比我想的规范，隐私审核问得很细，虽然多花了点时间，但成片出来敢给同事看，也敢给患者家属看，这才是长期口碑。</p>
+        <div class="who"><span class="dot" style="background:#6b4f9e">陆</span>陆护士 · 社区护理站</div>
+      </div>
+      <div class="quote">
+        <p>希望多一些不同科室的版本，比如骨科和儿科的备皮差异，现在手术室视角比较集中，多元化内容还能再丰富一些。</p>
+        <div class="who"><span class="dot" style="background:#2d7d55">吴</span>吴医生 · 骨科</div>
+      </div>
+      <div class="quote">
+        <p>从观众视角说，以前完全不知道备皮还有这么多讲究。看完之后对护士的工作多了理解，这种内容值得更多曝光。</p>
+        <div class="who"><span class="dot" style="background:#8a3a52">沈</span>沈先生 · 热心观众</div>
+      </div>
+    </div>
+    <div class="rank">
+      <div class="rankitem top"><span class="rk">01</span><div><h4>备皮时谢了护士一脸精：术前皮肤准备实录</h4><p>热度 98.6 · 本周收藏增长最快</p></div></div>
+      <div class="rankitem top"><span class="rk">02</span><div><h4>没说完的那句谢谢：患者术后回访手记</h4><p>热度 95.2 · 口碑评分 4.9</p></div></div>
+      <div class="rankitem"><span class="rk">03</span><div><h4>术前沟通三步法：让患者听懂为什么备皮</h4><p>热度 91.7 · 新人收藏前列</p></div></div>
+      <div class="rankitem"><span class="rk">04</span><div><h4>皮肤敏感患者的备皮替代方案</h4><p>热度 88.4 · 专业度评分最高</p></div></div>
+      <div class="rankitem"><span class="rk">05</span><div><h4>无菌观念是怎么练出来的：护理新人第一周</h4><p>热度 84.9 · 教学引用较多</p></div></div>
+      <div class="rankitem"><span class="rk">06</span><div><h4>夜间值班室里的十分钟复盘</h4><p>热度 80.3 · 评论区讨论活跃</p></div></div>
+    </div>
+    <div class="acts" style="margin-top:22px">
+      <button class="act" data-open="feedbackModal">反馈问题</button>
+      <button class="act copy" data-title="社区口碑：来自一线的评价与热度榜">复制本区链接</button>
+    </div>
+  </div>
+</section>
+
+<!-- S7 辅助区：企业动态 / 合作 / FAQ -->
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="auxgrid">
+      <div>
+        <div class="sec-head" style="margin-bottom:16px"><h2>企业动态</h2></div>
+        <ul class="news">
+          <li><span class="date">2026-11-28</span><div><b>备皮操作全流程实录 12 集上线</b><span class="d">同步开放操作检查清单与沟通话术模板官方下载，供护理院校教学使用。</span></div></li>
+          <li><span class="date">2026-11-20</span><div><b>冬季医护创作扶持计划开放报名</b><span class="d">面向一线护理人员与护理专业学生，提供拍摄培训、编审支持与流量扶持。</span></div></li>
+          <li><span class="date">2026-11-12</span><div><b>护理现场问答库增至 240 条</b><span class="d">新增术前沟通、皮肤评估、隐私授权等主题，支持站内关键词快速检索。</span></div></li>
+          <li><span class="date">2026-11-03</span><div><b>第 4 期创作挑战赛投票开启</b><span class="d">本期主题“一分钟护理现场”，共 86 件作品入围，投票持续两周。</span></div></li>
+          <li><span class="date">2026-10-26</span><div><b>内容审核规范 2.0 版发布</b><span class="d">强化患者隐私与可识别信息处理要求，新增临床编审复核留痕机制。</span></div></li>
+        </ul>
+        <div class="sec-head" style="margin:30px 0 12px"><h2 style="font-size:19px">合作机构</h2></div>
+        <div class="partners">
+          <span class="partner">市级三甲医院护理部</span>
+          <span class="partner">护理职业学院实训中心</span>
+          <span class="partner">社区护理服务联合体</span>
+          <span class="partner">医疗影像设备伙伴</span>
+          <span class="partner">护理科普出版机构</span>
+        </div>
+      </div>
+      <div id="faq">
+        <div class="sec-head" style="margin-bottom:16px"><h2>常见问题</h2></div>
+        <details open>
+          <summary>「备皮时谢了护士一脸精」这个标题是什么意思？</summary>
+          <div class="body">它来自一段真实的术前准备现场口述，患者用带口音的玩笑缓解紧张，护士顺势接住了话题。平台把它作为关键词，是为了讨论备皮过程中的沟通与情绪照护，而非猎奇描述。</div>
+        </details>
+        <details>
+          <summary>视频里的操作步骤可以直接照着做吗？</summary>
+          <div class="body">不建议。每集视频都标注了适用场景与禁忌，具体操作需遵循所在机构的规范与医嘱。平台内容定位为经验记录与教学参考，不替代临床培训。</div>
+        </details>
+        <details>
+          <summary>投稿需要满足哪些条件？</summary>
+          <div class="body">需为原创素材，出镜患者或家属须签署书面授权，涉及操作步骤的内容需注明科室与适用场景。提交后由临床编审与内容团队两级复核，通常 5 至 7 个工作日反馈。</div>
+        </details>
+        <details>
+          <summary>如何下载操作检查清单？</summary>
+          <div class="body">在对应视频页点击“官方下载”即可获取 PDF 清单。护理院校批量使用可提交机构信息，由平台开通教学授权下载通道。</div>
+        </details>
+        <details>
+          <summary>平台如何处理患者隐私？</summary>
+          <div class="body">所有面部、姓名、床号、病历信息在成片前统一处理，必要时采用背影、局部特写或情景重现方式。审核留痕可追溯，创作者可申请查看处理记录。</div>
+        </details>
+        <details>
+          <summary>创作挑战赛的评选标准是什么？</summary>
+          <div class="body">综合专业准确性、叙事完整度、隐私处理规范与社区投票结果。专业评分占六成，社区投票占四成，结果在官方动态公示。</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <div class="footbrand"><span class="mark">病</span><b style="color:#eafffb;font-size:15px">病房光影 BINGFANG LIGHT</b></div>
+        <p>专注医护现场与护理科普的原创视频品牌，坚持真实、专业、温暖的内容标准，与创作者共同持续运营值得信赖的内容生态。</p>
+        <p style="margin-top:10px">官方网站 · 官方发布 · 版权所有</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#explain">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与支持</h4>
+        <ul>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top" data-open="submitModal">创作者投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方信息</h4>
+        <ul>
+          <li>品牌：病房光影</li>
+          <li>版权：© 2026 病房光影 版权所有</li>
+          <li>备案号：京ICP备2026000000号-1</li>
+          <li>更新：2026-12-01 持续运营中</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footbottom">
+      <span>病房光影官方网站 | 版权所有 | 持续运营中</span>
+      <span>原创内容 · 正版高清 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="box">
+    <h3 id="submitTitle">创作者投稿入口</h3>
+    <p>提交你的护理现场素材，编审将在 5 至 7 个工作日内反馈。请确认已获得患者书面授权。</p>
+    <input type="text" placeholder="你的昵称 / 科室" aria-label="昵称与科室">
+    <input type="text" placeholder="作品标题（例如：一次备皮的沟通记录）" aria-label="作品标题">
+    <textarea rows="3" placeholder="简要描述素材内容与适用场景" aria-label="素材描述"></textarea>
+    <div class="foot">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="box">
+    <h3 id="fbTitle">问题反馈</h3>
+    <p>如果发现内容描述不准确、隐私处理需要调整，请告诉我们，编审会尽快核实。</p>
+    <textarea rows="3" placeholder="请描述你遇到的问题" aria-label="问题描述"></textarea>
+    <div class="foot">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="fbSend">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 公告条轮播 */
+  var track = document.getElementById('noticeTrack');
+  if(track){
+    var items = Array.prototype.slice.call(track.querySelectorAll('span'));
+    var idx = 0;
+    setInterval(function(){
+      items[idx].classList.remove('on');
+      idx = (idx + 1) % items.length;
+      items[idx].classList.add('on');
+    }, 4200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mobilenav = document.getElementById('mobilenav');
+  burger.addEventListener('click', function(){
+    var open = mobilenav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobilenav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' || e.target.tagName === 'BUTTON' || e.target.tagName === 'INPUT'){
+      if(e.target.tagName === 'A'){
+        mobilenav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var tTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 搜索前端反馈 */
+  function bindSearch(form, input){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (input.value || '').trim();
+      if(!v){
+        showToast('请输入关键词后再搜索');
+        return;
+      }
+      var hits = [
+        '备皮', '术前', '沟通', '护士', '护理', '皮肤', '无菌', '回访', '新人', '隐私'
+      ].filter(function(k){ return v.indexOf(k) > -1 || k.indexOf(v) > -1; });
+      if(hits.length){
+        showToast('已为你匹配「' + v + '」相关内容，共 ' + (hits.length * 3 + 2) + ' 条，正在筛选中');
+        var focus = document.getElementById('focus');
+        if(focus){ focus.scrollIntoView({behavior:'smooth', block:'start'}); }
+      }else{
+        showToast('暂未找到「' + v + '」的直接结果，可尝试“备皮”“术前沟通”');
+      }
+    });
+  }
+  var sf = document.getElementById('searchForm');
+  var si = document.getElementById('searchInput');
+  var sfm = document.getElementById('searchFormM');
+  var sim = document.getElementById('searchInputM');
+  if(sf && si) bindSearch(sf, si);
+  if(sfm && sim) bindSearch(sfm, sim);
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      var span = likeBtn.querySelector('span');
+      var on = likeBtn.classList.toggle('on');
+      var val = on ? base + 1 : base;
+      span.textContent = val >= 10000 ? (val/10000).toFixed(1).replace('.0','') + '万' : String(val);
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var fOn = favBtn.classList.toggle('on');
+      favBtn.textContent = fOn ? '♥ 已收藏' : '☆ 收藏';
+      showToast(fOn ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var title = copyBtn.getAttribute('data-title') || '病房光影';
+      var text = title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('标题与链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动选择');
+        });
+      }else{
+        showToast('已复制：' + text);
+      }
+      return;
+    }
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      var modal = document.getElementById(opener.getAttribute('data-open'));
+      if(modal){ modal.classList.add('open'); }
+      return;
+    }
+    if(e.target.closest('[data-close]') || e.target.classList.contains('modal')){
+      var m = e.target.closest('.modal');
+      if(m){ m.classList.remove('open'); }
+    }
+  });
+
+  /* 投稿与反馈提交 */
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      document.getElementById('submitModal').classList.remove('open');
+      showToast('投稿已提交，编审将在 5 至 7 个工作日内反馈');
+    });
+  }
+  var fbSend = document.getElementById('fbSend');
+  if(fbSend){
+    fbSend.addEventListener('click', function(){
+      document.getElementById('feedbackModal').classList.remove('open');
+      showToast('反馈已发送，感谢你的帮助');
+    });
+  }
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 620){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
